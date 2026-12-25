@@ -1,19 +1,26 @@
-# OOPS Using C++ (BCA 3rd Semester)
+# OOPS Using C++ — Practical Documents
 
-**Name:** Gurpreet  
-**Roll No:** R-55880
-**University:**  Jaipur National University
+**BCA Semester III | BCAOOCO302T22 | Jaipur National University**
 
-[Syllabus](Syllabus.md)
+Contains Aim, Theory, Procedure, Expected Output, and 10 Viva Q&As for each practical.
 
-## Experiments
-- [Exp 01 Class Object](Experiments/Exp-01-Class-Object.cpp)
-- [Exp 02 Constructor Destructor](Experiments/Exp-02-Constructor-Destructor.cpp)
-- [Exp 03 Static Friend](Experiments/Exp-03-Static-Friend.cpp)
-- [Exp 04 Function Overloading](Experiments/Exp-04-Function-Overloading.cpp)
-- [Exp 05 Operator Overloading](Experiments/Exp-05-Operator-Overloading.cpp)
-- [Exp 06 Inheritance](Experiments/Exp-06-Inheritance.cpp)
-- [Exp 07 Virtual Functions](Experiments/Exp-07-Virtual-Functions.cpp)
-- [Exp 08 File Handling](Experiments/Exp-08-File-Handling.cpp)
-- [Exp 09 Templates](Experiments/Exp-09-Templates.cpp)
-- [Exp 10 Exception Handling](Experiments/Exp-10-Exception-Handling.cpp)
+
+1. [Class and Object](Exp-01-Class-Object.md)
+
+2. [Constructor and Destructor](Exp-02-Constructor-Destructor.md)
+
+3. [Static Members and Friend Function](Exp-03-Static-Friend.md)
+
+4. [Function Overloading](Exp-04-Function-Overloading.md)
+
+5. [Operator Overloading](Exp-05-Operator-Overloading.md)
+
+6. [Inheritance](Exp-06-Inheritance.md)
+
+7. [Virtual and Pure Virtual Functions](Exp-07-Virtual-Functions.md)
+
+8. [File Handling](Exp-08-File-Handling.md)
+
+9. [Function Templates](Exp-09-Templates.md)
+
+10. [Exception Handling](Exp-10-Exception-Handling.md)
